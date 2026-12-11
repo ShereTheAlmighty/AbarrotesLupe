@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Abarrotes Lupe - Caja</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="productos.html">Productos</a>
+    <a href="caja.html">Caja Rápida</a>
+    <a href="pedidos.html">Pedidos</a>
+    <a href="nosotros.html">Nosotros</a>
+  </nav>
+
+  <div class="caja">
+    <h1> Cuenta </h1>
+    <p>Haz clic para sumar productos a tu cuenta:</p>
+    <button onclick="sumarProducto(24)">+ Tortillas ($24)</button>
+    <button onclick="sumarProducto(28)">+ Leche ($28)</button>
+    <button onclick="sumarProducto(35)">+ Refresco ($35)</button>
+    <br><br>
+    <h3>Total a pagar: $<span id="total">0</span></h3>
+    <button onclick="limpiarCuenta()">Nueva Cuenta</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

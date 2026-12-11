@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Abarrotes Lupe - Pedidos</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="productos.html">Productos</a>
+    <a href="caja.html">Caja Rápida</a>
+    <a href="pedidos.html">Pedidos</a>
+    <a href="nosotros.html">Nosotros</a>
+  </nav>
+
+  <div class="caja">
+    <h1>Haz tu Pedido</h1>
+    <form onsubmit="hacerPedido(event)">
+      <label>Tu nombre:</label><br>
+      <input type="text" id="cliente" required><br><br>
+      
+      <label>¿Qué necesitas?</label><br>
+      <input type="text" id="producto" required><br><br>
+      
+      <button type="submit">Enviar Pedido</button>
+    </form>
+    <p id="mensaje"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #fdf6ec;
+}
+
+nav {
+  background-color: #d35400;
+  padding: 12px;
+  margin-bottom: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-right: 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.caja {
+  background: white;
+  padding: 20px;
+  border: 1px solid #e0c9a6;
+}
